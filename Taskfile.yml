@@ -1,0 +1,8 @@
+version: '3'
+tasks:
+  test:
+    cmds: [go test ./...]
+  lint:
+    cmds: [go vet ./...]
+  format:
+    cmds: [go fmt ./...]
